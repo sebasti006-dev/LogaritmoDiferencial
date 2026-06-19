@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER"
+      spacing="18"
+      stylesheets="@style.css"
+      xmlns="http://javafx.com/javafx/13"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.espoch.logaritmodiferencial.controller.PrimaryController">
+
+    <Label styleClass="titulo"
+           text="Diferenciación Logarítmica"/>
+
+    <TextField fx:id="txtFuncion"
+               maxWidth="520"
+               promptText="Ejemplo: ln(x^2+1)"/>
+
+    <Button text="Resolver"
+            onAction="#resolver"/>
+
+    <Button text="Limpiar"
+            styleClass="boton-secundario"
+            onAction="#abrirVentanaLimpiar"/>
+
+    <TextArea fx:id="txtResultado"
+              maxWidth="560"
+              prefHeight="230"
+              editable="false"
+              wrapText="true"/>
+
+</VBox>

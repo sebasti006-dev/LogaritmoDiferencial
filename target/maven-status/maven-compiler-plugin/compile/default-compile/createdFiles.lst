@@ -1,0 +1,10 @@
+ec\edu\espoch\logaritmodiferencial\model\OperacionMath.class
+ec\edu\espoch\logaritmodiferencial\model\DiferenciacionLog.class
+ec\edu\espoch\logaritmodiferencial\model\Problema.class
+ec\edu\espoch\logaritmodiferencial\App.class
+ec\edu\espoch\logaritmodiferencial\dao\ProblemaDao.class
+ec\edu\espoch\logaritmodiferencial\controller\SecondaryController.class
+ec\edu\espoch\logaritmodiferencial\dao\ProblemaDaoImplemet.class
+module-info.class
+ec\edu\espoch\logaritmodiferencial\util\CalculadoraLog.class
+ec\edu\espoch\logaritmodiferencial\controller\PrimaryController.class
