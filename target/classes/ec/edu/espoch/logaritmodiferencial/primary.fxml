@@ -3,19 +3,31 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER"
+<VBox alignment="TOP_CENTER"
       spacing="18"
       stylesheets="@style.css"
+      prefWidth="700"
+      prefHeight="600"
       xmlns="http://javafx.com/javafx/13"
       xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="ec.edu.espoch.logaritmodiferencial.controller.PrimaryController">
 
-    <Label styleClass="titulo"
-           text="Diferenciación Logarítmica"/>
+    <Label text="Diferenciación Logarítmica"
+           styleClass="titulo"/>
+
+    <ComboBox fx:id="cbTipoLogaritmo"
+              prefWidth="260"
+              promptText="Seleccione tipo"/>
+
+    <TextField fx:id="txtBase"
+               prefWidth="520"
+               prefHeight="45"
+               promptText="Ingrese la base. Ejemplo: 2"/>
 
     <TextField fx:id="txtFuncion"
-               maxWidth="520"
-               promptText="Ejemplo: ln(x^2+1)"/>
+               prefWidth="520"
+               prefHeight="45"
+               promptText="Ingrese u(x). Ejemplo: x^3+1"/>
 
     <Button text="Resolver"
             onAction="#resolver"/>
@@ -25,8 +37,8 @@
             onAction="#abrirVentanaLimpiar"/>
 
     <TextArea fx:id="txtResultado"
-              maxWidth="560"
-              prefHeight="230"
+              prefWidth="650"
+              prefHeight="300"
               editable="false"
               wrapText="true"/>
 

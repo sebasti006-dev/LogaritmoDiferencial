@@ -1,3 +1,4 @@
+
 package ec.edu.espoch.logaritmodiferencial.util;
 
 public class CalculadoraLog {
@@ -14,6 +15,21 @@ public class CalculadoraLog {
 
             String u = funcion.substring(3, funcion.length() - 1);
             String derivadaU = derivarPolinomio(u);
+             if (derivadaU.equals("0")) {
+
+        return "FUNCIÓN:\n"
+                + "f(x) = ln(" + u + ")\n\n"
+                + "FÓRMULA:\n"
+                + "f'(x) = u' / u\n\n"
+                + "IDENTIFICAMOS:\n"
+                + "u = " + u + "\n"
+                + "u' = 0\n\n"
+                + "OBSERVACIÓN:\n"
+                + "El valor ingresado es una constante.\n"
+                + "Por lo tanto, su derivada es 0.\n\n"
+                + "RESULTADO:\n"
+                + "f'(x) = 0";
+    }
 
             return "FUNCIÓN:\n"
                     + "f(x) = ln(" + u + ")\n\n"
@@ -33,6 +49,22 @@ public class CalculadoraLog {
             String base = funcion.substring(4, inicioParentesis);
             String u = funcion.substring(inicioParentesis + 1, funcion.length() - 1);
             String derivadaU = derivarPolinomio(u);
+            if (derivadaU.equals("0")) {
+
+    return "FUNCIÓN:\n"
+            + "f(x) = log_" + base + "(" + u + ")\n\n"
+            + "FÓRMULA:\n"
+            + "f'(x) = u' / (u · ln(a))\n\n"
+            + "IDENTIFICAMOS:\n"
+            + "a = " + base + "\n"
+            + "u = " + u + "\n"
+            + "u' = 0\n\n"
+            + "OBSERVACIÓN:\n"
+            + "El valor ingresado es una constante.\n"
+            + "Por lo tanto, su derivada es 0.\n\n"
+            + "RESULTADO:\n"
+            + "f'(x) = 0";
+}
 
             return "FUNCIÓN:\n"
                     + "f(x) = log_" + base + "(" + u + ")\n\n"
@@ -55,9 +87,14 @@ public class CalculadoraLog {
                 + "log_10(x^2+1)";
     }
 
-    private static String derivarPolinomio(String u) {
+private static String derivarPolinomio(String u) {
 
     u = u.replace(" ", "");
+
+    // Si u es un número, es constante
+    if (u.matches("\\d+")) {
+        return "0";
+    }
 
     if (u.equals("x")) {
         return "1";
@@ -110,3 +147,4 @@ public class CalculadoraLog {
     return "u'";
 }
 }
+
